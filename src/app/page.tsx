@@ -237,7 +237,6 @@ export default function Page() {
                     <Button
                       variant="outline"
                       className="flex h-8 items-center gap-2"
-                      disabled
                     >
                       <FileDown className="size-4" />
                       <span>Download CV</span>
