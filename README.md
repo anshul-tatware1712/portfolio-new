@@ -27,23 +27,14 @@ I'm driven by the challenge of turning ideas into fast, interactive, and meaning
 
 ## 💼 Professional Experience
 
-### **SDE-1 (Frontend Engineer)** @ Pixel Tech
+### **SDE-1 (Software Engineer)** @ MTS
 
-_Apr 2025 - Aug 2025 | On-site_
+_Jan 2024 - Present | On-site_
 
-- Led development of real-time chat and campaign tools for flagship product
-- Improved app performance and optimized user experience resulting in faster load times
-- Contributed to core product features: analytics, documentation, and notification systems
-- Built reusable design components and improved development efficiency across teams
-
-### **Frontend Developer Intern** @ Pixel Tech
-
-_Dec 2024 - Mar 2025 | On-site_
-
-- Developed multi-utility web app from concept to deployment
-- Translated designs into interactive, accessible user interfaces
-- Focused on SEO, performance optimization, and accessibility standards
-- Collaborated using Git version control and contributed to analytics setup
+- Built DuoChat CRM features (shared inbox, leads, campaigns, templates) and Meta WhatsApp API workflows, including a drag-and-drop WhatsApp Flows builder
+- Delivered a Next.js 15 headless storefront serving 25K+ SKUs across Sana Commerce and Microsoft Dynamics 365 Commerce
+- Built a Binance P2P-style marketplace with order workflows and MetaMask/TronLink USDT deposits and withdrawals
+- Built a React Native and Expo trading app integrating REST APIs for authentication, trading, wallets, and history
 
 ---
 

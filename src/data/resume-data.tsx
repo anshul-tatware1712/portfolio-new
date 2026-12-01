@@ -226,23 +226,13 @@ export const RESUME_DATA = {
       link: "#",
       badges: ["On Site"],
       title: "SDE-1 (Software Engineer)",
-      start: "Aug 2025",
+      start: "Jan 2024",
       end: undefined,
       description: [
         "Built DuoChat CRM features for shared inbox, contact and lead management, campaigns, templates, and workspace administration using React, TypeScript, and Redux Toolkit.",
         "Developed Meta WhatsApp API workflows and real-time messaging, including a drag-and-drop WhatsApp Flows builder for booking, lead capture, and order tracking; reduced template creation from 30 minutes to 3 minutes and increased CTR by 47%.",
         "Delivered landing, SSO, product listing and detail, cart, and checkout journeys for a Next.js 15 headless storefront serving 25K+ SKUs across Sana Commerce and Microsoft Dynamics 365 Commerce.",
         "Implemented RSC, SSR/SSG, ISR, caching, on-demand revalidation, localized SEO metadata, Site Builder features, and commerce API integrations for catalogs, pricing, customers, carts, and orders.",
-      ],
-    },
-    {
-      company: "Pixel Technology",
-      link: "https://pixeltechnology.in",
-      badges: ["On Site"],
-      title: "SDE-1 (Software Engineer)",
-      start: "Dec 2024",
-      end: "Aug 2025",
-      description: [
         "Built a Binance P2P-style marketplace with authentication, trading dashboards, offer listings, profiles, and transaction history using React and TypeScript.",
         "Implemented P2P order workflows for creation, payment confirmation, asset release, cancellations, and disputes with reusable components, typed state, and API integrations.",
         "Integrated MetaMask and TronLink for USDT deposits and withdrawals on EVM-compatible and TRON networks, handling wallet connections and transaction states.",
@@ -298,6 +288,28 @@ export const RESUME_DATA = {
   },
 
   projects: [
+    {
+      title: "BrokeBnB: Airbnb-style Booking Platform (Microservices)",
+      techStack: [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "ShadCN UI",
+        "TanStack Query",
+        "Go (chi)",
+        "Node.js",
+        "Express",
+        "MySQL",
+        "Prisma",
+        "Sequelize",
+        "Redis",
+        "BullMQ",
+        "Bazel",
+      ],
+      description:
+        "Built an end-to-end Airbnb-style booking platform as five independent services: a Go API gateway (JWT auth, RBAC, token-bucket rate limiting, reverse proxy), Hotel, Booking and Notification services in Node.js, and a Next.js 16 frontend. Covers the full journey from search and listing details to booking, payment, and email confirmation. Prevents double bookings with Redis distributed locks (Redlock) and idempotency keys, rolls back failed reservations, confirms bookings after payment, and sends booking emails asynchronously through BullMQ queues. Room availability is kept fresh by a nightly cron job, and the platform is seeded with 1,000 listings.",
+    },
     {
       title: "DuoChat: AI WhatsApp Automation Platform",
       techStack: [
@@ -360,37 +372,37 @@ export const RESUME_DATA = {
       description:
         "Built a personal freelancing portfolio to showcase major projects, services, and testimonials, with integrated contact forms and social links. The site features a polished, modern UI, mobile responsiveness, animated transitions, and SEO optimizationstreamlining client reachout and elevating professional presence.",
       link: {
-        label: "devtriex.com",
-        href: "https://www.devtriex.com/",
+        label: "dev-trix.vercel.app",
+        href: "https://dev-trix.vercel.app/",
       },
     },
-    {
-      title: "Startlyz: Boilerplate-Free SaaS Development Kit",
-      techStack: [
-        "Next.js 15",
-        "TypeScript",
-        "Tailwind CSS",
-        "ShadCN UI",
-        "Zustand",
-        "TanStack Query/Router",
-        "React-Hook-Form",
-        "Framer Motion",
-        "SWR",
-        "Node.js",
-        "MongoDB",
-        "Docker",
-        "Vercel",
-        "PostHog",
-        "Sentry",
-        "Playwright",
-      ],
-      description:
-        "Designed and shipped a dynamic SaaS starter kit allowing users to scaffold production-grade SaaS codebases (frontend, backend, devops) with zero boilerplate overhead. Features multi-tenancy, role-based access, form generation, real-time microservice support, analytics, automated testing, and CI/CD workflows.",
-      link: {
-        label: "startlyz.vercel.app",
-        href: "https://startlyz.vercel.app/",
-      },
-    },
+    // {
+    //   title: "Startlyz: Boilerplate-Free SaaS Development Kit",
+    //   techStack: [
+    //     "Next.js 15",
+    //     "TypeScript",
+    //     "Tailwind CSS",
+    //     "ShadCN UI",
+    //     "Zustand",
+    //     "TanStack Query/Router",
+    //     "React-Hook-Form",
+    //     "Framer Motion",
+    //     "SWR",
+    //     "Node.js",
+    //     "MongoDB",
+    //     "Docker",
+    //     "Vercel",
+    //     "PostHog",
+    //     "Sentry",
+    //     "Playwright",
+    //   ],
+    //   description:
+    //     "Designed and shipped a dynamic SaaS starter kit allowing users to scaffold production-grade SaaS codebases (frontend, backend, devops) with zero boilerplate overhead. Features multi-tenancy, role-based access, form generation, real-time microservice support, analytics, automated testing, and CI/CD workflows.",
+    //   link: {
+    //     label: "startlyz.vercel.app",
+    //     href: "https://startlyz.vercel.app/",
+    //   },
+    // },
     {
       title: "PokéAPI Dashboard",
       techStack: [
