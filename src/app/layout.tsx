@@ -75,11 +75,6 @@ export default function RootLayout({
           name="viewport"
           content="width=device-width, initial-scale=1, viewport-fit=cover"
         />
-        <link
-          rel="icon"
-          href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>"
-          type="image/svg+xml"
-        />
         {/* Apply dark mode class BEFORE any rendering to prevent flash */}
         <script
           dangerouslySetInnerHTML={{
