@@ -237,9 +237,15 @@ export default function Page() {
                     <Button
                       variant="outline"
                       className="flex h-8 items-center gap-2"
+                      asChild
                     >
-                      <FileDown className="size-4" />
-                      <span>Download CV</span>
+                      <a
+                        href={RESUME_DATA.resumeUrl}
+                        download="Anshul_Resume.pdf"
+                      >
+                        <FileDown className="size-4" />
+                        <span>Download CV</span>
+                      </a>
                     </Button>
                   </div>
                   <div className="hidden flex-col gap-x-1 text-sm text-muted-foreground print:flex">
